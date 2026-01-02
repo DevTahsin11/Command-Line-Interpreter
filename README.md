@@ -1,6 +1,4 @@
 Tahsin Ahmed
-CISC 3985: Operating Systems
-Final Project: Command Line Interpreter
 
 Project Overview:
 
